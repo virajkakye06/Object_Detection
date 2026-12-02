@@ -1,2 +1,2 @@
 # Object_Detection
-These project includes Computer Vision.
+These project includes Computer (Eye).
